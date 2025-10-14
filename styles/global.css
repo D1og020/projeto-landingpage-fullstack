@@ -14,7 +14,7 @@
 
 :root {
 
-    --bg-cokor: #09090b;
+    --bg-color: #09090b;
     --surface-color: #18181B;
     --stroke-color: #27272A;
 
@@ -54,7 +54,7 @@ html {
 }
 
 body {
-    background-color: var(--bg-cokor);
+    background-color: var(--bg-color);
 }
 
 h1, h2, h3 {
