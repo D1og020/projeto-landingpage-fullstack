@@ -92,6 +92,11 @@ ul[role="list"]{
     list-style: none;
 }
 
+img {
+    max-width: 100%;
+    display: inline-block;
+}
+
 /* SE A LARGURA FOR MAIOR OU IGUAL A 80em OU 1280 px */
 /* APLICA A REGRA DO MEDIA QUERIE */
 @media (width >= 80em) {
